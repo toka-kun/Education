@@ -527,14 +527,6 @@
     "channelId": "",
     "playlistId": ""
   },
-  "asia/famelack-EJU67zKw2oX8W5": {
-    "name": "HBC Hokkaido News 24",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "NFRjO0_AcbM",
-    "channelId": "",
-    "playlistId": ""
-  },
   "asia/famelack-OPJr34iVleC5zs": {
     "name": "Hiroshima News 24",
     "genre": "optional",
@@ -555,7 +547,7 @@
     "name": "JapaNews24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "Ko-5MScBjyM",
+    "fallbackVideoId": "cCltSiFg5tI",
     "channelId": "",
     "playlistId": ""
   },

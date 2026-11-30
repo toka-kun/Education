@@ -86,25 +86,11 @@
         "maxOutputTokens": 943718,
         "desc": ""
       },
-      "google/gemini-4-argon": {
-        "displayName": "Gemini 4 Argon",
-        "shortName": "4 Argon",
-        "cost": "2.00/10.00",
-        "tags": ["expensive"],
-        "effort": ["low", "medium", "high"],
-        "defaultEffort": "medium",
-        "intelligenceIndex": 50.5,
-        "inputModalities": ["text", "file", "image", "audio", "video"],
-        "outputModalities": ["text"],
-        "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
-        "desc": "2026年12月からは2倍の通常価格"
-      },
       "google/gemini-4-carbon": {
         "displayName": "Gemini 4 Carbon",
         "shortName": "4 Carbon",
-        "cost": "2.00/10.00",
-        "tags": ["expensive"],
+        "cost": "4.00/20.00",
+        "tags": ["very-expensive"],
         "effort": ["low", "medium", "high"],
         "defaultEffort": "medium",
         "intelligenceIndex": 60.1,
@@ -112,7 +98,7 @@
         "outputModalities": ["text"],
         "contextWindow": 1048576,
         "maxOutputTokens": 943718,
-        "desc": "2026年12月からは2倍の通常価格"
+        "desc": ""
       }
     }
   },
@@ -572,7 +558,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943717,
+        "maxOutputTokens": 131072,
         "desc": ""
       },
       "z-ai/glm-5.3": {
@@ -639,11 +625,11 @@
         "tags": [],
         "effort": ["low", "medium", "high"],
         "defaultEffort": "medium",
-        "intelligenceIndex": 28.5,
+        "intelligenceIndex": 40.4,
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
-        "contextWindow": 1000000,
-        "maxOutputTokens": 64000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 32768,
         "desc": ""
       }
     }

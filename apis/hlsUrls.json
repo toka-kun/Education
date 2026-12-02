@@ -527,6 +527,14 @@
     "channelId": "",
     "playlistId": ""
   },
+  "asia/famelack-EJU67zKw2oX8W5": {
+    "name": "HBC Hokkaido News 24",
+    "genre": "optional",
+    "hlsUrl": "",
+    "fallbackVideoId": "4sf8hwBvLkY",
+    "channelId": "",
+    "playlistId": ""
+  },
   "asia/famelack-OPJr34iVleC5zs": {
     "name": "Hiroshima News 24",
     "genre": "optional",
@@ -540,14 +548,6 @@
     "genre": "optional",
     "hlsUrl": "",
     "fallbackVideoId": "tvgbZZYS4Nk",
-    "channelId": "",
-    "playlistId": ""
-  },
-  "asia/famelack-G0HNzTOFDVRXMe": {
-    "name": "JapaNews24",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "ZfDANR-NAbY",
     "channelId": "",
     "playlistId": ""
   },
@@ -571,7 +571,7 @@
     "name": "MRO",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "X_hOuIl1Zt4",
+    "fallbackVideoId": "8G9SXlk22eY",
     "channelId": "",
     "playlistId": ""
   },
@@ -692,6 +692,14 @@
     "genre": "optional",
     "hlsUrl": "",
     "fallbackVideoId": "hgogqv0lZpE",
+    "channelId": "",
+    "playlistId": ""
+  },
+  "asia/famelack-QlJob3NpyaPaoh": {
+    "name": "TOS News",
+    "genre": "optional",
+    "hlsUrl": "",
+    "fallbackVideoId": "dfcBaIqceqQ",
     "channelId": "",
     "playlistId": ""
   },

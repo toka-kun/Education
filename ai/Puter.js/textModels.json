@@ -285,6 +285,25 @@
       }
     }
   },
+  "🇺🇸 Amazon": {
+    "desc": "",
+    "models": {
+      "amazon/ergo-1.0": {
+        "displayName": "Amazon Ergo",
+        "shortName": "Amazon Ergo",
+        "cost": "1.00/3.00",
+        "tags": [],
+        "effort": [],
+        "defaultEffort": null,
+        "intelligenceIndex": 38,
+        "inputModalities": ["text"],
+        "outputModalities": ["text"],
+        "contextWindow": 1048576,
+        "maxOutputTokens": 131072,
+        "desc": ""
+      }
+    }
+  },
   "🇺🇸 SpaceXSI (xAI)": {
     "desc": "",
     "models": {
@@ -492,7 +511,7 @@
         "inputModalities": ["text"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
+        "maxOutputTokens": 393216,
         "desc": "9月14日からV4.1 Proの提供開始まで、すべてのリクエストはV4.1 Flashにルーティングされ、V4.1 Flashの料金が適用されます。"
       }
     }

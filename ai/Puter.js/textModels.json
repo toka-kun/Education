@@ -587,7 +587,7 @@
         "tags": ["expensive"],
         "effort": ["low", "high", "max"],
         "defaultEffort": "max",
-        "intelligenceIndex": null,
+        "intelligenceIndex": 42,
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
@@ -648,7 +648,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 64000,
+        "maxOutputTokens": 943718,
         "desc": ""
       }
     }

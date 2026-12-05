@@ -631,6 +631,20 @@
         "contextWindow": 1048576,
         "maxOutputTokens": 524288,
         "desc": ""
+      },
+      "minimax/minimax-m4": {
+        "displayName": "MiniMax M4",
+        "shortName": "MiniMax M4",
+        "cost": "0.80/3.10",
+        "tags": [],
+        "effort": ["low", "medium", "high", "xhigh", "max"],
+        "defaultEffort": "max",
+        "intelligenceIndex": 47,
+        "inputModalities": ["text", "image", "video"],
+        "outputModalities": ["text"],
+        "contextWindow": 1000000,
+        "maxOutputTokens": 524288,
+        "desc": ""
       }
     }
   },
@@ -681,7 +695,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 65536,
+        "maxOutputTokens": 943718,
         "desc": ""
       }
     }
@@ -741,6 +755,20 @@
   "🇨🇳 InclusionAI": {
     "desc": "",
     "models": {
+      "inclusionai/ling-3.2-air": {
+        "displayName": "Ling 3.2 Air",
+        "shortName": "Ling 3.2 Air",
+        "cost": "0.50/1.00",
+        "tags": [],
+        "effort": [],
+        "defaultEffort": null,
+        "intelligenceIndex": 23,
+        "inputModalities": ["text", "image"],
+        "outputModalities": ["text"],
+        "contextWindow": 262144,
+        "maxOutputTokens": 32768,
+        "desc": ""
+      },
       "inclusionai/ling-3.2-flash": {
         "displayName": "Ling 3.2 Flash",
         "shortName": "Ling 3.2 Flash",

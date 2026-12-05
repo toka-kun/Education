@@ -91,7 +91,7 @@
     "name": "NBC News",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "LedJI24EZ8c",
+    "fallbackVideoId": "",
     "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
     "playlistId": "UULVeY0bbntWzzVIaj2z3QigXg"
   },
@@ -99,9 +99,9 @@
     "name": "CBC News",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "5vfaDsMhCF4",
-    "channelId": "UCuFFtHWoLl5fauMMD5Ww2jA",
-    "playlistId": "UULVuFFtHWoLl5fauMMD5Ww2jA"
+    "fallbackVideoId": "",
+    "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
+    "playlistId": "UULV8p1vwvWtl6T73JiExfWs1g"
   },
   "na/ctv-news": {
     "name": "CTV News",
@@ -555,7 +555,7 @@
     "name": "JapaNews24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "jzOw9FyW0vI",
+    "fallbackVideoId": "UGrtqda18uY",
     "channelId": "",
     "playlistId": ""
   },
@@ -684,14 +684,6 @@
     "genre": "optional",
     "hlsUrl": "",
     "fallbackVideoId": "m9UTkNVzdKE",
-    "channelId": "",
-    "playlistId": ""
-  },
-  "asia/famelack-ToMXBmes3Kja4W": {
-    "name": "TeNY Niigata News",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "UemTp5s26W0",
     "channelId": "",
     "playlistId": ""
   },

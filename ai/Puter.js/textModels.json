@@ -577,7 +577,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
+        "maxOutputTokens": 131072,
         "desc": ""
       },
       "z-ai/glm-5.4": {

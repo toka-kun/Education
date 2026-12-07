@@ -519,6 +519,20 @@
   "🇨🇳 Alibaba": {
     "desc": "",
     "models": {
+      "qwen/qwen4-35b-a3b": {
+        "displayName": "Qwen4 35B A3B",
+        "shortName": "Qwen4 35B A3B",
+        "cost": "0.06/0.36",
+        "tags": [],
+        "effort": ["none", "low", "high", "xhigh"],
+        "defaultEffort": "high",
+        "intelligenceIndex": 25,
+        "inputModalities": ["text", "image", "video"],
+        "outputModalities": ["text"],
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "desc": ""
+      },
       "qwen/qwen3.8-flash": {
         "displayName": "Qwen3.8 Flash",
         "shortName": "Qwen3.8 Flash",
@@ -736,11 +750,11 @@
   "🇨🇳 Baidu": {
     "desc": "",
     "models": {
-      "baidu/ernie-5.5-flash-preview:free": {
+      "baidu/ernie-5.5-flash-preview": {
         "displayName": "ERNIE 5.5 Flash Preview",
         "shortName": "ERNIE 5.5 Flash Preview",
-        "cost": "0.00/0.00",
-        "tags": ["free"],
+        "cost": "0.28/1.13",
+        "tags": [],
         "effort": ["none", "low", "medium", "high"],
         "defaultEffort": "high",
         "intelligenceIndex": null,

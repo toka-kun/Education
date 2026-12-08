@@ -437,8 +437,8 @@
       "sakana/sakana-namazu": {
         "displayName": "Sakana Namazu",
         "shortName": "Namazu",
-        "cost": "0.95/4.00",
-        "tags": ["recommended"],
+        "cost": "1.90/6.00",
+        "tags": ["recommended", "expensive"],
         "effort": ["none", "high"],
         "defaultEffort": "high",
         "intelligenceIndex": null,
@@ -484,8 +484,8 @@
       "mistralai/mistral-large-4-0": {
         "displayName": "Mistral Large 4",
         "shortName": "Mistral Large 4",
-        "cost": "1.36/4.18",
-        "tags": ["expensive"],
+        "cost": "0.70/2.10",
+        "tags": [],
         "effort": ["none", "high"],
         "defaultEffort": "high",
         "intelligenceIndex": 26,
@@ -578,7 +578,7 @@
       "qwen/qwen4-max": {
         "displayName": "Qwen4 Max",
         "shortName": "Qwen4 Max",
-        "cost": "1.50/4.50",
+        "cost": "1.425/4.275",
         "tags": ["expensive"],
         "effort": ["none", "low", "high", "xhigh"],
         "defaultEffort": "high",

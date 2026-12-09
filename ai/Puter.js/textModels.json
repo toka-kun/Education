@@ -248,7 +248,7 @@
         "outputModalities": ["text"],
         "contextWindow": 1000000,
         "maxOutputTokens": 128000,
-        "desc": ""
+        "desc": "フォールバック時はOpus 5またはOpus 4.8で実行されます。"
       }
     }
   },

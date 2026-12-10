@@ -27,7 +27,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 262144,
-        "maxOutputTokens": 16384,
+        "maxOutputTokens": 65024,
         "desc": ""
       },
       "google/gemini-3.5-flash-lite": {
@@ -248,7 +248,7 @@
         "outputModalities": ["text"],
         "contextWindow": 1000000,
         "maxOutputTokens": 128000,
-        "desc": "フォールバック時はOpus 5またはOpus 4.8で実行されます。"
+        "desc": ""
       }
     }
   },
@@ -431,6 +431,25 @@
       }
     }
   },
+  "🇫🇷 Mistral AI": {
+    "desc": "",
+    "models": {
+      "mistralai/mistral-large-4-0": {
+        "displayName": "Mistral Large 4",
+        "shortName": "Mistral Large 4",
+        "cost": "0.70/2.10",
+        "tags": [],
+        "effort": ["none", "high"],
+        "defaultEffort": "high",
+        "intelligenceIndex": 26,
+        "inputModalities": ["text", "image"],
+        "outputModalities": ["text"],
+        "contextWindow": 1048576,
+        "maxOutputTokens": 262144,
+        "desc": ""
+      }
+    }
+  },
   "🇯🇵 Sakana AI": {
     "desc": "",
     "models": {
@@ -478,21 +497,21 @@
       }
     }
   },
-  "🇫🇷 Mistral AI": {
+  "🇰🇷 Upstage AI": {
     "desc": "",
     "models": {
-      "mistralai/mistral-large-4-0": {
-        "displayName": "Mistral Large 4",
-        "shortName": "Mistral Large 4",
-        "cost": "0.70/2.10",
+      "upstage/solar-mini-4-5": {
+        "displayName": "Solar Mini 4.5",
+        "shortName": "Solar Mini 4.5",
+        "cost": "0.01/0.04",
         "tags": [],
-        "effort": ["none", "high"],
-        "defaultEffort": "high",
-        "intelligenceIndex": 26,
-        "inputModalities": ["text", "image"],
+        "effort": ["none", "minimal", "low", "medium", "high", "xhigh", "max"],
+        "defaultEffort": "medium",
+        "intelligenceIndex": 24,
+        "inputModalities": ["text"],
         "outputModalities": ["text"],
-        "contextWindow": 1048576,
-        "maxOutputTokens": 262144,
+        "contextWindow": 524288,
+        "maxOutputTokens": 131072,
         "desc": ""
       }
     }
@@ -511,7 +530,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 384000,
+        "maxOutputTokens": 943718,
         "desc": "日本時間の平日10:00〜13:00、および15:00〜19:00は2倍のピーク時間帯料金"
       },
       "deepseek/deepseek-v4-pro-0813": {
@@ -605,7 +624,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
+        "maxOutputTokens": 131072,
         "desc": ""
       },
       "z-ai/glm-5.4": {
@@ -807,7 +826,7 @@
         "intelligenceIndex": 33,
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
-        "contextWindow": 262144,
+        "contextWindow": 1048576,
         "maxOutputTokens": 235929,
         "desc": ""
       }

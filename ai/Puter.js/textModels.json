@@ -161,15 +161,15 @@
         "maxOutputTokens": 128000,
         "desc": "27.2万トークンを超えるプロンプトの場合、入力価格は2倍、出力価格は1.5倍になります。"
       },
-      "openai/gpt-6.2-astra": {
-        "displayName": "GPT-6.2 Astra",
-        "shortName": "6.2 Astra",
+      "openai/gpt-6.3-astra": {
+        "displayName": "GPT-6.3 Astra",
+        "shortName": "6.3 Astra",
         "cost": "8.00/40.00",
         "tags": ["very-expensive"],
         "effort": ["low", "medium", "high", "xhigh", "max"],
         "defaultEffort": "medium",
-        "intelligenceIndex": 62,
-        "inputModalities": ["text", "file", "image"],
+        "intelligenceIndex": 64,
+        "inputModalities": ["text", "file", "image", "audio"],
         "outputModalities": ["text"],
         "contextWindow": 1050000,
         "maxOutputTokens": 128000,
@@ -826,7 +826,7 @@
         "intelligenceIndex": 33,
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
-        "contextWindow": 1048576,
+        "contextWindow": 262144,
         "maxOutputTokens": 235929,
         "desc": ""
       }

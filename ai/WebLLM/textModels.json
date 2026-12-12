@@ -2164,6 +2164,56 @@
   "その他": {
     "desc": "",
     "models": {
+      "LFM3-1.7B-q4f16_1-MLC": {
+        "model": "https://huggingface.co/mlc-ai/LFM3-1.7B-q4f16_1-MLC/resolve/074e7321aa0dc70440396d9c31e145c9e51de12a/",
+        "model_lib": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/main/web-llm-models/v0_2_87/base/LFM3-1.7B-q4f16_1_cs256-webgpu.wasm",
+        "vram_required_MB": 2304,
+        "overrides": {
+          "context_window_size": 4096
+        },
+        "required_features": [
+          "shader-f16"
+        ],
+        "displayName": "LFM3 1.7B (q4f16_1)",
+        "shortName": "LFM3 1.7B (q4f16)",
+        "desc": ""
+      },
+      "LFM3-1.7B-q4f32_1-MLC": {
+        "model": "https://huggingface.co/mlc-ai/LFM3-1.7B-q4f32_1-MLC/resolve/e7f24c15eb24d2c21418067a39f87961f05fd992/",
+        "model_lib": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/main/web-llm-models/v0_2_87/base/LFM3-1.7B-q4f32_1_cs256-webgpu.wasm",
+        "vram_required_MB": 2560,
+        "overrides": {
+          "context_window_size": 4096
+        },
+        "displayName": "LFM3 1.7B (q4f32_1)",
+        "shortName": "LFM3 1.7B (q4f32)",
+        "desc": ""
+      },
+      "LFM3-1.7B-q8f16_1-MLC": {
+        "model": "https://huggingface.co/mlc-ai/LFM3-1.7B-q8f16_1-MLC/resolve/da27f38fd202a66dcba74a3ac74d0f6c2be0ad5a/",
+        "model_lib": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/main/web-llm-models/v0_2_87/base/LFM3-1.7B-q8f16_1_cs256-webgpu.wasm",
+        "vram_required_MB": 2304,
+        "overrides": {
+          "context_window_size": 4096
+        },
+        "required_features": [
+          "shader-f16"
+        ],
+        "displayName": "LFM3 1.7B (q8f16_1)",
+        "shortName": "LFM3 1.7B (q8f16)",
+        "desc": ""
+      },
+      "LFM3-1.7B-q8f32_1-MLC": {
+        "model": "https://huggingface.co/mlc-ai/LFM3-1.7B-q8f32_1-MLC/resolve/513805f25bc1a9219a58fd78a655944acf5f7570/",
+        "model_lib": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/main/web-llm-models/v0_2_87/base/LFM3-1.7B-q8f32_1_cs256-webgpu.wasm",
+        "vram_required_MB": 2560,
+        "overrides": {
+          "context_window_size": 4096
+        },
+        "displayName": "LFM3 1.7B (q8f32_1)",
+        "shortName": "LFM3 1.7B (q8f32)",
+        "desc": ""
+      },
       "MiniCPM5-2B-q4f16_1-MLC": {
         "model": "https://huggingface.co/mlc-ai/MiniCPM5-2B-q4f16_1-MLC",
         "model_lib": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/main/web-llm-models/v0_2_87/base/MiniCPM5-2B-q4f16_1_cs1k-webgpu.wasm",

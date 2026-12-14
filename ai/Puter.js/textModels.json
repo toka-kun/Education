@@ -412,7 +412,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 65536,
+        "maxOutputTokens": 943718,
         "desc": ""
       },
       "thinkingmachines/inkling-2-small": {

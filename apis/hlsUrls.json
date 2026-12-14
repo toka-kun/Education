@@ -543,6 +543,14 @@
     "channelId": "",
     "playlistId": ""
   },
+  "asia/famelack-G0HNzTOFDVRXMe": {
+    "name": "JapaNews24",
+    "genre": "optional",
+    "hlsUrl": "",
+    "fallbackVideoId": "_cE2gABSVB8",
+    "channelId": "",
+    "playlistId": ""
+  },
   "asia/famelack-DYc6FdzoKztkkH": {
     "name": "KBC News",
     "genre": "optional",

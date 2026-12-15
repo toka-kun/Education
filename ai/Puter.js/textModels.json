@@ -355,7 +355,7 @@
     "desc": "",
     "models": {
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-        "displayName": "Nemotron 3 Nano Omni",
+        "displayName": "Nemotron 3 Nano Omni 30B A3B",
         "shortName": "Nemotron 3 Nano Omni",
         "cost": "0.00/0.00",
         "tags": ["free"],
@@ -394,6 +394,20 @@
         "outputModalities": ["text"],
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
+        "desc": "入力内容が学習等に使われる場合があります。"
+      },
+      "nvidia/nemotron-3-ultra-550b-a55b:free": {
+        "displayName": "Nemotron 3 Ultra 550B A55B",
+        "shortName": "Nemotron 3 Ultra",
+        "cost": "0.00/0.00",
+        "tags": ["free"],
+        "effort": ["none", "medium", "high"],
+        "defaultEffort": "high",
+        "intelligenceIndex": 12,
+        "inputModalities": ["text"],
+        "outputModalities": ["text"],
+        "contextWindow": 1000000,
+        "maxOutputTokens": 65536,
         "desc": "入力内容が学習等に使われる場合があります。"
       }
     }

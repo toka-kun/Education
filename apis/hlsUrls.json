@@ -531,7 +531,7 @@
     "name": "HBC Hokkaido News 24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "ac2vS9tz3ck",
+    "fallbackVideoId": "WYM2IYieF1E",
     "channelId": "",
     "playlistId": ""
   },
@@ -548,6 +548,14 @@
     "genre": "optional",
     "hlsUrl": "",
     "fallbackVideoId": "tvgbZZYS4Nk",
+    "channelId": "",
+    "playlistId": ""
+  },
+  "asia/famelack-G0HNzTOFDVRXMe": {
+    "name": "JapaNews24",
+    "genre": "optional",
+    "hlsUrl": "",
+    "fallbackVideoId": "UlylH0CbA20",
     "channelId": "",
     "playlistId": ""
   },
@@ -571,7 +579,7 @@
     "name": "MRO",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "uoL6iI_kdEo",
+    "fallbackVideoId": "9ORiO-O2MZs",
     "channelId": "",
     "playlistId": ""
   },

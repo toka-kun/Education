@@ -533,11 +533,11 @@
   "🇨🇳 DeepSeek": {
     "desc": "",
     "models": {
-      "deepseek/deepseek-v4.1-flash-1017": {
+      "deepseek/deepseek-v4.1-flash-1017:free": {
         "displayName": "DeepSeek V4.1 Flash 1017",
         "shortName": "V4.1 Flash 1017",
-        "cost": "0.15/0.60",
-        "tags": [],
+        "cost": "0.00/0.00",
+        "tags": ["free"],
         "effort": ["none", "low", "high", "max"],
         "defaultEffort": "high",
         "intelligenceIndex": 32,
@@ -639,6 +639,20 @@
         "outputModalities": ["text"],
         "contextWindow": 1048576,
         "maxOutputTokens": 131072,
+        "desc": ""
+      },
+      "z-ai/glm-5.3:free": {
+        "displayName": "GLM-5.3",
+        "shortName": "GLM-5.3",
+        "cost": "0.00/0.00",
+        "tags": ["free"],
+        "effort": ["low", "high", "max"],
+        "defaultEffort": "max",
+        "intelligenceIndex": 32,
+        "inputModalities": ["text"],
+        "outputModalities": ["text"],
+        "contextWindow": 1048576,
+        "maxOutputTokens": 943718,
         "desc": ""
       },
       "z-ai/glm-5.4": {

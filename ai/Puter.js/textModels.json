@@ -426,7 +426,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
+        "maxOutputTokens": 65536,
         "desc": ""
       },
       "thinkingmachines/inkling-2-small": {
@@ -638,7 +638,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 131072,
+        "maxOutputTokens": 943718,
         "desc": ""
       },
       "z-ai/glm-5.3:free": {

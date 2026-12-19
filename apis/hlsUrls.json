@@ -531,7 +531,7 @@
     "name": "HBC Hokkaido News 24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "m1RbpBK67No",
+    "fallbackVideoId": "k0RnBOGs_IY",
     "channelId": "",
     "playlistId": ""
   },
@@ -555,7 +555,7 @@
     "name": "JapaNews24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "vK2pKffHTG8",
+    "fallbackVideoId": "yBgdqXLh9m0",
     "channelId": "",
     "playlistId": ""
   },
@@ -575,11 +575,19 @@
     "channelId": "",
     "playlistId": ""
   },
+  "asia/famelack-pfwAikq4d2rvpc": {
+    "name": "KYT Kagoshima Yomiuri Television",
+    "genre": "optional",
+    "hlsUrl": "",
+    "fallbackVideoId": "2CfXESv6Mzs",
+    "channelId": "",
+    "playlistId": ""
+  },
   "asia/famelack-LXJZE9lLeFU629": {
     "name": "MRO",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "e1m-h2UaduE",
+    "fallbackVideoId": "TdMzAeHMNzI",
     "channelId": "",
     "playlistId": ""
   },
@@ -699,7 +707,7 @@
     "name": "TOS News",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "dfcBaIqceqQ",
+    "fallbackVideoId": "ZUTj5tnJ0ts",
     "channelId": "",
     "playlistId": ""
   },
@@ -726,6 +734,14 @@
     "fallbackVideoId": "",
     "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
     "playlistId": "UULVNsidkYpIAQ4QaufptQBPHQ"
+  },
+  "asia/famelack-JIHZDaqzj6yTSY": {
+    "name": "アイドルマスターチャンネル",
+    "genre": "optional",
+    "hlsUrl": "",
+    "fallbackVideoId": "UfF610FGdDk",
+    "channelId": "",
+    "playlistId": ""
   },
   "asia/cti-news": {
     "name": "CTI News (Taiwan)",

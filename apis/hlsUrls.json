@@ -531,7 +531,7 @@
     "name": "HBC Hokkaido News 24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "k0RnBOGs_IY",
+    "fallbackVideoId": "wyoiftOjZ1s",
     "channelId": "",
     "playlistId": ""
   },
@@ -555,7 +555,7 @@
     "name": "JapaNews24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "yBgdqXLh9m0",
+    "fallbackVideoId": "fGL7aBukD3E",
     "channelId": "",
     "playlistId": ""
   },
@@ -575,19 +575,11 @@
     "channelId": "",
     "playlistId": ""
   },
-  "asia/famelack-pfwAikq4d2rvpc": {
-    "name": "KYT Kagoshima Yomiuri Television",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "2CfXESv6Mzs",
-    "channelId": "",
-    "playlistId": ""
-  },
   "asia/famelack-LXJZE9lLeFU629": {
     "name": "MRO",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "TdMzAeHMNzI",
+    "fallbackVideoId": "yGV0NrhC8Xs",
     "channelId": "",
     "playlistId": ""
   },
@@ -651,7 +643,7 @@
     "name": "RKB News 24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "S4BepJ5XQWA",
+    "fallbackVideoId": "-LMD8BLA8PY",
     "channelId": "",
     "playlistId": ""
   },
@@ -723,7 +715,7 @@
     "name": "UTY News 24h",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "AozxbfzIWcY",
+    "fallbackVideoId": "JTYnleJ97bo",
     "channelId": "",
     "playlistId": ""
   },

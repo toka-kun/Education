@@ -713,7 +713,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 693000,
+        "maxOutputTokens": 943718,
         "desc": ""
       }
     }
@@ -746,7 +746,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 524288,
+        "maxOutputTokens": 943718,
         "desc": ""
       }
     }

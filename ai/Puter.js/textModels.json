@@ -469,7 +469,7 @@
         "tags": ["recommended"],
         "effort": ["low", "high", "max"],
         "defaultEffort": "high",
-        "intelligenceIndex": 33,
+        "intelligenceIndex": 34,
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
@@ -596,7 +596,7 @@
         "tags": [],
         "effort": ["none", "low", "high", "max"],
         "defaultEffort": "high",
-        "intelligenceIndex": 38,
+        "intelligenceIndex": 40,
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
@@ -760,7 +760,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
+        "maxOutputTokens": 524288,
         "desc": ""
       }
     }
@@ -775,7 +775,7 @@
         "tags": [],
         "effort": ["low", "medium", "high", "xhigh", "max"],
         "defaultEffort": "max",
-        "intelligenceIndex": 36,
+        "intelligenceIndex": 37,
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
@@ -798,7 +798,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 65536,
+        "maxOutputTokens": 471859,
         "desc": ""
       },
       "tencent/hy4": {
@@ -893,7 +893,7 @@
         "tags": [],
         "effort": [],
         "defaultEffort": null,
-        "intelligenceIndex": 29,
+        "intelligenceIndex": 30,
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 262144,

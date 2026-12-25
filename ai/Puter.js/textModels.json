@@ -177,7 +177,7 @@
       },
       "openai/gpt-6.2-cyber": {
         "displayName": "GPT-6.2 Cyber",
-        "shortName": "GPT-6.2 Cyber",
+        "shortName": "6.2 Cyber",
         "cost": "40.00/200.00",
         "tags": ["very-expensive"],
         "effort": [],

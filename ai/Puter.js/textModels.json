@@ -174,6 +174,20 @@
         "contextWindow": 1050000,
         "maxOutputTokens": 128000,
         "desc": "27.2万トークンを超えるプロンプトの場合、入力価格は2倍、出力価格は1.5倍になります。"
+      },
+      "openai/gpt-6.2-cyber": {
+        "displayName": "GPT-6.2 Cyber",
+        "shortName": "GPT-6.2 Cyber",
+        "cost": "40.00/200.00",
+        "tags": ["very-expensive"],
+        "effort": [],
+        "defaultEffort": null,
+        "intelligenceIndex": null,
+        "inputModalities": ["text"],
+        "outputModalities": ["text"],
+        "contextWindow": 1050000,
+        "maxOutputTokens": 128000,
+        "desc": "27.2万トークンを超えるプロンプトの場合、入力価格は2倍、出力価格は1.5倍になります。"
       }
     }
   },
@@ -194,33 +208,33 @@
         "maxOutputTokens": 128000,
         "desc": "10万トークンを超えるプロンプトの場合、価格は5倍になります。"
       },
-      "anthropic/claude-sonnet-5-5": {
-        "displayName": "Claude Sonnet 5.5",
-        "shortName": "Sonnet 5.5",
+      "anthropic/claude-sonnet-5-6": {
+        "displayName": "Claude Sonnet 5.6",
+        "shortName": "Sonnet 5.6",
         "cost": "2.00/10.00",
         "tags": ["expensive"],
         "effort": ["low", "medium", "high", "xhigh", "max"],
-        "defaultEffort": "high",
-        "intelligenceIndex": 52,
+        "defaultEffort": "medium",
+        "intelligenceIndex": 59,
         "inputModalities": ["text", "file", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1000000,
         "maxOutputTokens": 128000,
-        "desc": "フォールバック時はSonnet 5またはSonnet 4.6で実行されます。"
+        "desc": "フォールバック時はSonnet 5.5またはSonnet 5またはSonnet 4.6で実行されます。"
       },
-      "anthropic/claude-opus-5-5": {
-        "displayName": "Claude Opus 5.5",
-        "shortName": "Opus 5.5",
+      "anthropic/claude-opus-5-6": {
+        "displayName": "Claude Opus 5.6",
+        "shortName": "Opus 5.6",
         "cost": "4.00/20.00",
         "tags": ["very-expensive"],
         "effort": ["low", "medium", "high", "xhigh", "max"],
-        "defaultEffort": "high",
-        "intelligenceIndex": 55,
+        "defaultEffort": "medium",
+        "intelligenceIndex": 65,
         "inputModalities": ["text", "file", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1000000,
         "maxOutputTokens": 128000,
-        "desc": "フォールバック時はOpus 5またはOpus 4.8で実行されます。"
+        "desc": "フォールバック時はOpus 5.5またはOpus 5またはOpus 4.8で実行されます。"
       },
       "anthropic/claude-fable-5-2": {
         "displayName": "Claude Fable 5.2",
@@ -248,7 +262,7 @@
         "outputModalities": ["text"],
         "contextWindow": 1000000,
         "maxOutputTokens": 128000,
-        "desc": ""
+        "desc": "フォールバック時はOpus 5またはOpus 4.8で実行されます。"
       }
     }
   },
@@ -600,7 +614,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 943718,
+        "maxOutputTokens": 262144,
         "desc": "日本時間の平日10:00〜13:00、および15:00〜19:00は2倍のピーク時間帯料金"
       }
     }

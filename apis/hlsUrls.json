@@ -531,7 +531,7 @@
     "name": "HBC Hokkaido News 24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "wyoiftOjZ1s",
+    "fallbackVideoId": "crScpElFRTY",
     "channelId": "",
     "playlistId": ""
   },
@@ -555,7 +555,7 @@
     "name": "JapaNews24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "fGL7aBukD3E",
+    "fallbackVideoId": "c_fFkLfM1f0",
     "channelId": "",
     "playlistId": ""
   },
@@ -579,7 +579,7 @@
     "name": "MRO",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "yGV0NrhC8Xs",
+    "fallbackVideoId": "p9wdUJmQTxA",
     "channelId": "",
     "playlistId": ""
   },
@@ -639,14 +639,6 @@
     "channelId": "",
     "playlistId": ""
   },
-  "asia/famelack-dS0Hi9Oo1lT24W": {
-    "name": "RKB News 24",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "-LMD8BLA8PY",
-    "channelId": "",
-    "playlistId": ""
-  },
   "asia/famelack-kbQV9EuwPGLwNE": {
     "name": "SBS News",
     "genre": "optional",
@@ -684,14 +676,6 @@
     "genre": "optional",
     "hlsUrl": "",
     "fallbackVideoId": "m9UTkNVzdKE",
-    "channelId": "",
-    "playlistId": ""
-  },
-  "asia/famelack-PMnW8x6cQgamlD": {
-    "name": "Tokai TV News ONE",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "hgogqv0lZpE",
     "channelId": "",
     "playlistId": ""
   },

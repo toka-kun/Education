@@ -272,7 +272,7 @@
       "meta/muse-glimmer-1.5": {
         "displayName": "Muse Glimmer 1.5",
         "shortName": "Muse Glimmer 1.5",
-        "cost": "0.29/1.20",
+        "cost": "0.30/1.20",
         "tags": [],
         "effort": ["low", "medium", "high", "xhigh"],
         "defaultEffort": "medium",
@@ -280,7 +280,7 @@
         "inputModalities": ["text", "image", "video"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 65536,
+        "maxOutputTokens": 943718,
         "desc": ""
       },
       "meta/muse-ember-1.1": {
@@ -614,7 +614,7 @@
         "inputModalities": ["text", "image"],
         "outputModalities": ["text"],
         "contextWindow": 1048576,
-        "maxOutputTokens": 393216,
+        "maxOutputTokens": 943718,
         "desc": "日本時間の平日10:00〜13:00、および15:00〜19:00は2倍のピーク時間帯料金"
       }
     }

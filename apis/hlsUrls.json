@@ -555,7 +555,7 @@
     "name": "JapaNews24",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "pw6MUaf8brQ",
+    "fallbackVideoId": "bTGL9FiBMuw",
     "channelId": "",
     "playlistId": ""
   },
@@ -572,14 +572,6 @@
     "genre": "optional",
     "hlsUrl": "",
     "fallbackVideoId": "j0SW3bmbiMc",
-    "channelId": "",
-    "playlistId": ""
-  },
-  "asia/famelack-LXJZE9lLeFU629": {
-    "name": "MRO",
-    "genre": "optional",
-    "hlsUrl": "",
-    "fallbackVideoId": "p9wdUJmQTxA",
     "channelId": "",
     "playlistId": ""
   },
@@ -659,7 +651,7 @@
     "name": "STV News Hokkaido",
     "genre": "optional",
     "hlsUrl": "",
-    "fallbackVideoId": "Fc70w2PSU5I",
+    "fallbackVideoId": "mPlfhar7wIM",
     "channelId": "",
     "playlistId": ""
   },
